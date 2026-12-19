@@ -1,0 +1,16 @@
+# Carpetas de compilación y distribución
+/build/
+/dist/
+
+# Archivos de configuración local de NetBeans (rutas propias de tu PC)
+/nbproject/private/
+
+# Archivos compilados o empaquetados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
